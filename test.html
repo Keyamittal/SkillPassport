@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skill + Domain Test | SkillPassport</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="test.html">Skill + Domain Test</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="tasks.html">Tasks</a>
+  </nav>
+
+  <h1>🧩 Skill + Domain Test</h1>
+  <form id="combinedForm" class="quiz-form">
+
+    <!-- ===== USER NAME INPUT ===== -->
+    <div class="question">
+      <label for="username">👤 Enter Your Name:</label><br>
+      <input type="text" id="username" name="username" placeholder="e.g., Keya Mittal" required />
+    </div>
+
+    <!-- ====== Skill Questions ====== -->
+    <h2>🧠 Core Skills</h2>
+    <div class="question">
+      <label>I enjoy solving logic puzzles.</label><br>
+      <input type="radio" name="logic" value="80" required> Agree
+      <input type="radio" name="logic" value="50"> Neutral
+      <input type="radio" name="logic" value="30"> Disagree
+    </div>
+
+    <div class="question">
+      <label>I stay calm while solving tough problems.</label><br>
+      <input type="radio" name="problem" value="80" required> Agree
+      <input type="radio" name="problem" value="50"> Neutral
+      <input type="radio" name="problem" value="30"> Disagree
+    </div>
+
+    <div class="question">
+      <label>I come up with creative ideas easily.</label><br>
+      <input type="radio" name="creativity" value="80" required> Agree
+      <input type="radio" name="creativity" value="50"> Neutral
+      <input type="radio" name="creativity" value="30"> Disagree
+    </div>
+
+    <div class="question">
+      <label>I like working with teams.</label><br>
+      <input type="radio" name="teamwork" value="80" required> Agree
+      <input type="radio" name="teamwork" value="50"> Neutral
+      <input type="radio" name="teamwork" value="30"> Disagree
+    </div>
+
+    <!-- ====== Domain Questions ====== -->
+    <h2>💻 Tech Interests</h2>
+
+    <script>
+      const domainQuestions = [
+        ["I enjoy designing clean, visually appealing interfaces.", "design"],
+        ["I like solving logical problems and debugging code.", "web"],
+        ["I’m fascinated by how machines can 'learn' from data.", "ai"],
+        ["I enjoy analyzing trends and patterns in data sets.", "data"],
+        ["I like protecting systems and solving security issues.", "cyber"],
+        ["I love building websites and making them interactive.", "web"],
+        ["I’m curious about cloud computing and online storage.", "cloud"],
+        ["I like optimizing databases and managing data efficiently.", "data"],
+        ["I enjoy automating repetitive tasks or using bots.", "automation"],
+        ["I’m interested in how devices connect and communicate (IoT).", "iot"],
+        ["I like managing teams and tech projects.", "management"],
+        ["I prefer building mobile apps instead of web apps.", "app"],
+        ["I love experimenting with creative animations or visual effects.", "design"],
+        ["I enjoy testing and finding bugs in code.", "automation"],
+        ["I get excited about applying AI to real-world problems.", "ai"]
+      ];
+
+      document.write(domainQuestions.map((q, i) => `
+        <div class="question">
+          <label>${i + 1}. ${q[0]}</label><br>
+          <input type="radio" name="q${i}" value="${q[1]}" required> Agree
+          <input type="radio" name="q${i}" value=""> Neutral
+          <input type="radio" name="q${i}" value=""> Disagree
+        </div>
+      `).join(''));
+    </script>
+
+    <button type="submit" class="btn">Submit & View Dashboard</button>
+  </form>
+
+  <script src="js/combinedTest.js"></script>
+</body>
+</html>

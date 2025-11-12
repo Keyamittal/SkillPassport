@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | SkillPassport</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrious/4.0.2/qrious.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+
+<body>
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="test.html">Skill + Domain Test</a>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="tasks.html">Tasks</a>
+  </nav>
+
+  <h1>📈 Your Dashboard</h1>
+  <canvas id="skillChart"></canvas>
+  <h3 id="careerResult"></h3>
+  <h3 id="domainResult"></h3>
+
+  <!-- 🪪 SkillPassport Digital ID Card -->
+<div class="passport-card" id="passportCard">
+  <div class="passport-header">
+    <img src="https://cdn-icons-png.flaticon.com/512/2920/2920244.png" width="60" alt="logo" />
+    <h2>SkillPassport Digital ID</h2>
+  </div>
+  <p><strong>Name:</strong> Keya Mittal</p>
+  <p id="uniqueId"></p>
+  <p><strong>Tech Domain:</strong> <span id="domainName"></span></p>
+  <p><strong>Career Fit:</strong> <span id="careerFit"></span></p>
+  <canvas id="qrCode" width="120" height="120"></canvas>
+  <button id="downloadBtn" class="btn">📄 Download Premium Digital ID</button>
+</div>
+
+
+  <a href="tasks.html" class="btn">Go to Tasks</a>
+
+  <script src="js/chartSetup.js"></script>
+</body>
+</html>
